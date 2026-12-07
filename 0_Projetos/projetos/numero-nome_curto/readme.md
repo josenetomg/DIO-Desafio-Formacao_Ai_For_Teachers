@@ -1,0 +1,10 @@
+- título e breve descrição;
+- problema ou necessidade educacional;
+- público e disciplina;
+- objetivo de aprendizagem;
+- ferramenta ou modelo de IA utilizado;
+- procedimentos e prompts principais;
+- resultado obtido;
+- limitações, riscos e ações de mitigação;
+- referências, créditos e informações de autoria;
+- status do projeto: rascunho, em revisão, aprovado ou concluído.
